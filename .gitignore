@@ -1,0 +1,21 @@
+# Caches and Bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local Database & Journals
+youtube_scheduler.db
+youtube_scheduler.db-journal
+
+# Credentials & Tokens
+client_secrets.json
+token.pickle
+
+# Environment & Configurations
+venv/
+.env
+
+# Staged Local Videos
+uploads/*
+!uploads/.gitkeep
